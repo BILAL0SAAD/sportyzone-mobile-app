@@ -9,7 +9,7 @@
   
   **A comprehensive mobile application for booking sports stadiums with real-time availability, team management, and secure payments**
   
- ![Home](screenshots/home.png) |  [Features](#-features) • [Screenshots](#-screenshots) • [Installation](#-installation) • [Tech Stack](#-tech-stack) • [API](#-backend-api)
+  [Features](#-features) • [Screenshots](#-screenshots) • [Installation](#-installation) • [Tech Stack](#-tech-stack) • [API](#-backend-api)
 
 </div>
 
