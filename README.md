@@ -9,7 +9,7 @@
   
   **A comprehensive mobile application for booking sports stadiums with real-time availability, team management, and secure payments**
   
-  [Features](#-features) • [Screenshots](#-screenshots) • [Installation](#-installation) • [Tech Stack](#-tech-stack) • [API](#-backend-api)
+ ![Home](screenshots/home.png) |  [Features](#-features) • [Screenshots](#-screenshots) • [Installation](#-installation) • [Tech Stack](#-tech-stack) • [API](#-backend-api)
 
 </div>
 
@@ -39,7 +39,7 @@ SportyZone is a feature-rich mobile application that revolutionizes the way spor
 - **Advanced Search** - Filter by sport, location, availability, and amenities
 - **Real-Time Booking** - Check availability and book stadiums instantly
 - **Weather Integration** - View weather conditions for booking dates
-- **Team Management** 
+- **Team Management**
   - Create and manage teams with custom lineups
   - Visual formation editor with drag-and-drop player positioning
   - Team statistics and trophy collections
@@ -75,18 +75,21 @@ SportyZone is a feature-rich mobile application that revolutionizes the way spor
 <div align="center">
 
 ### Authentication & Onboarding
-| Welcome Screen | Sign Up | Login |
-|:---:|:---:|:---:|
+
+|           Welcome Screen            |              Sign Up              |              Login              |
+| :---------------------------------: | :-------------------------------: | :-----------------------------: |
 | ![Welcome](screenshots/welcome.png) | ![Signup](screenshots/signup.png) | ![Login](screenshots/login.png) |
 
 ### Home & Discovery
-| Home Feed | Stadium Details | Booking Modal |
-|:---:|:---:|:---:|
+
+|           Home Feed           |           Stadium Details           |            Booking Modal            |
+| :---------------------------: | :---------------------------------: | :---------------------------------: |
 | ![Home](screenshots/home.png) | ![Details](screenshots/details.png) | ![Booking](screenshots/booking.png) |
 
 ### Team Management
-| Team Lineup Editor | Club Profile |
-|:---:|:---:|
+
+|        Team Lineup Editor         |         Club Profile          |
+| :-------------------------------: | :---------------------------: |
 | ![Lineup](screenshots/lineup.png) | ![Club](screenshots/club.png) |
 
 </div>
@@ -145,7 +148,7 @@ API_BASE_URL=http://your-backend-url:4000/api
 Edit `utils/axios.js` and update the `baseURL` to your backend server:
 
 ```javascript
-baseURL: "http://YOUR_LOCAL_IP:4000/api"
+baseURL: "http://YOUR_LOCAL_IP:4000/api";
 ```
 
 5. **Start the development server**
@@ -238,6 +241,7 @@ const axiosInstance = axios.create({
 ### Authentication Flow
 
 The app uses JWT token-based authentication:
+
 1. User logs in with email/password
 2. Server returns JWT token
 3. Token stored in AsyncStorage
@@ -250,23 +254,28 @@ The app uses JWT token-based authentication:
 The mobile app connects to a Node.js/Express backend with the following endpoints:
 
 ### Authentication
+
 - `POST /api/auth/register` - User registration
 - `POST /api/auth/login` - User login
 - `POST /api/auth/reset-password` - Password reset
 
 ### Players
+
 - `GET /api/player` - Get current player profile
 - `PUT /api/player` - Update player profile
 
 ### Posts
+
 - `GET /api/posts/recommended` - Get recommended posts
 - `POST /api/posts` - Create new post
 
 ### Clubs & Stadiums
+
 - `GET /api/clubs` - Get all clubs
 - `GET /api/clubs/:id` - Get club details
 
 ### Bookings
+
 - `POST /api/bookings` - Create booking request
 - `GET /api/bookings/user` - Get user bookings
 
@@ -282,16 +291,16 @@ The mobile app connects to a Node.js/Express backend with the following endpoint
 // Example: Book a stadium
 const bookStadium = async (clubId, date, time, sport) => {
   try {
-    const response = await axiosInstance.post('/bookings', {
+    const response = await axiosInstance.post("/bookings", {
       club_id: clubId,
       booking_date: date,
       booking_time: time,
       sport: sport,
-      level: 'Excellent'
+      level: "Excellent",
     });
-    console.log('Booking created:', response.data);
+    console.log("Booking created:", response.data);
   } catch (error) {
-    console.error('Booking failed:', error);
+    console.error("Booking failed:", error);
   }
 };
 ```
@@ -303,11 +312,11 @@ const bookStadium = async (clubId, date, time, sport) => {
 const updateLineup = async (teamId, lineup) => {
   try {
     const response = await axiosInstance.put(`/teams/${teamId}/lineup`, {
-      lineup: lineup
+      lineup: lineup,
     });
-    console.log('Lineup updated:', response.data);
+    console.log("Lineup updated:", response.data);
   } catch (error) {
-    console.error('Update failed:', error);
+    console.error("Update failed:", error);
   }
 };
 ```
@@ -317,6 +326,7 @@ const updateLineup = async (teamId, lineup) => {
 ## 🚧 Development Roadmap
 
 ### Current Features ✅
+
 - [x] User authentication and authorization
 - [x] Stadium browsing and booking
 - [x] Team management with lineup editor
@@ -325,6 +335,7 @@ const updateLineup = async (teamId, lineup) => {
 - [x] Payment processing
 
 ### Upcoming Features 🔜
+
 - [ ] Live match tracking
 - [ ] Video sharing and highlights
 - [ ] Advanced analytics dashboard
