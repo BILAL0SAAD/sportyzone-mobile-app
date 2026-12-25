@@ -1,392 +1,184 @@
-# ⚽ SportyZone - Sports Stadium Booking Platform
-
 <div align="center">
-  
-  ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-  ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-  ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-  
-  **A comprehensive mobile application for booking sports stadiums with real-time availability, team management, and secure payments**
-  
-  [Features](#-features) • [Screenshots](#-screenshots) • [Installation](#-installation) • [Tech Stack](#-tech-stack) • [API](#-backend-api)
+
+# SportyZone
+
+**Book a pitch, build a team, run a tournament.** A React Native app for sports facility booking, with a social layer for the people who play on them.
+
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 
 </div>
 
----
-
-## 📋 Overview
-
-SportyZone is a feature-rich mobile application that revolutionizes the way sports enthusiasts book and manage stadium reservations. Built with React Native and Expo, the app provides a seamless experience for players, teams, and stadium owners to connect and organize sporting events.
-
-### 🎯 Key Highlights
-
-- **Smart Booking System** - Real-time stadium availability with weather integration
-- **Team Management** - Create teams, manage lineups, and organize matches
-- **Social Features** - Connect with players, follow clubs, and join tournaments
-- **Multi-Sport Support** - Football, Basketball, Tennis, and more
-- **Secure Payments** - Integrated Stripe payment gateway
-- **Advanced Filtering** - Find perfect stadiums based on sport, location, and amenities
-
----
-
-## ✨ Features
-
-### 🏟️ For Players & Teams
-
-- **User Authentication** - Secure login and registration with JWT tokens
-- **Stadium Discovery** - Browse stadiums with detailed information, ratings, and photos
-- **Advanced Search** - Filter by sport, location, availability, and amenities
-- **Real-Time Booking** - Check availability and book stadiums instantly
-- **Weather Integration** - View weather conditions for booking dates
-- **Team Management**
-  - Create and manage teams with custom lineups
-  - Visual formation editor with drag-and-drop player positioning
-  - Team statistics and trophy collections
-- **Social Networking**
-  - Follow players, teams, and clubs
-  - Send and receive friend requests
-  - Create posts looking for players or teams
-  - Challenge other teams to matches
-- **Profile Management** - Comprehensive player profiles with statistics and achievements
-- **Notifications** - Real-time updates for bookings, requests, and team invitations
-
-### 🏢 For Stadium Owners
-
-- **Club Profiles** - Showcase stadiums with photos, amenities, and operating hours
-- **Booking Management** - Accept or decline booking requests
-- **Analytics Dashboard** - Track bookings and stadium utilization
-- **Multiple Fields** - Manage multiple fields within a single club
-- **Amenities Listing** - Highlight facilities (WiFi, Parking, Gym, etc.)
-
-### 🎮 Additional Features
-
-- **Tournament System** - Create and join tournaments
-- **League Management** - Organize and participate in leagues
-- **Post Feed** - Share updates, find players, and announce matches
-- **In-App Messaging** - Communicate with other users
-- **Rating System** - Rate stadiums and view community feedback
-- **Multi-Language Support** - Localized experience
-
----
-
-## 📱 Screenshots
+<br/>
 
 <div align="center">
 
-### Authentication & Onboarding
+| Welcome | Sign up | Sign in |
+| :-: | :-: | :-: |
+| <img src="screenshots/welcome.png" width="230"/> | <img src="screenshots/signup.png" width="230"/> | <img src="screenshots/login.png" width="230"/> |
 
-|           Welcome Screen            |              Sign Up              |              Login              |
-| :---------------------------------: | :-------------------------------: | :-----------------------------: |
-| ![Welcome](screenshots/welcome.png) | ![Signup](screenshots/signup.png) | ![Login](screenshots/login.png) |
+| Home | Stadium detail | Booking |
+| :-: | :-: | :-: |
+| <img src="screenshots/home.png" width="230"/> | <img src="screenshots/details.png" width="230"/> | <img src="screenshots/booking.png" width="230"/> |
 
-### Home & Discovery
-
-|           Home Feed           |           Stadium Details           |            Booking Modal            |
-| :---------------------------: | :---------------------------------: | :---------------------------------: |
-| ![Home](screenshots/home.png) | ![Details](screenshots/details.png) | ![Booking](screenshots/booking.png) |
-
-### Team Management
-
-|        Team Lineup Editor         |         Club Profile          |
-| :-------------------------------: | :---------------------------: |
-| ![Lineup](screenshots/lineup.png) | ![Club](screenshots/club.png) |
+| Lineup editor | Club profile |
+| :-: | :-: |
+| <img src="screenshots/lineup.png" width="340"/> | <img src="screenshots/club.png" width="340"/> |
 
 </div>
 
-> **Note:** Add your screenshots to a `screenshots` folder in the repository
+<br/>
 
----
+## Overview
 
-## 🚀 Installation
+Booking a pitch in most places still means phoning around. SportyZone puts the available slots, the price and the weather forecast in one screen, then handles the payment.
 
-### Prerequisites
+Around that sits the part that actually keeps people coming back: teams with editable lineups, a feed for finding players, follows between players and clubs, and tournaments.
 
-Before you begin, ensure you have the following installed:
+Built as my Software Engineering graduation project at **Al-Sham Private University**. The backend is a separate service — **[sports-app-backend](https://github.com/BILAL0SAAD/sports-app-backend)**, 28 route modules and 30 models.
 
-- [Node.js](https://nodejs.org/) (v14 or higher)
-- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
-- [Expo CLI](https://docs.expo.dev/get-started/installation/)
-- [Git](https://git-scm.com/)
+<br/>
 
-### Setup Instructions
+## Features
 
-1. **Clone the repository**
+### For players and teams
+
+| | |
+|---|---|
+| **Authentication** | Email and password with JWT, plus Google sign-in |
+| **Stadium discovery** | Browse clubs and fields with photos, ratings and amenities |
+| **Search and filter** | By sport, location, availability and facilities |
+| **Booking** | Live slot availability, with the weather forecast for the date |
+| **Teams** | Create a team, edit the lineup with a drag-and-drop formation editor, track statistics and trophies |
+| **Social** | Follow players, teams and clubs; friend requests; posts looking for players; challenge another team |
+| **Profile** | Player statistics, positions and achievements |
+| **Notifications** | Bookings, requests and team invitations, in-app and push |
+
+### For club owners
+
+Club profiles with photos, amenities and opening hours · accept or decline booking requests · manage several fields under one club · see booking and utilisation figures.
+
+### Across the app
+
+Tournaments and leagues · a post feed · ratings and reviews · English and Arabic.
+
+<br/>
+
+## Stack
+
+| Layer | Choice |
+|---|---|
+| **Framework** | Expo 54 · React Native 0.81 · React 19 |
+| **Language** | TypeScript |
+| **Routing** | Expo Router, file-based with typed routes |
+| **Auth** | Firebase Auth · Google Sign-In |
+| **Data** | Supabase (PostgreSQL) · Firestore |
+| **State** | Redux Toolkit · TanStack Query |
+| **Styling** | NativeWind · Tailwind |
+| **Payments** | Stripe |
+| **Native** | notifications · location · contacts · image picker · haptics |
+| **i18n** | i18next · expo-localization |
+
+<br/>
+
+## Project structure
+
+```
+├── app/                     Expo Router screens
+│   ├── auth/                welcome · login · signup
+│   │                        verify-email · forgot-password
+│   ├── (tabs)/              home · fields · profile
+│   │   └── profile/         edit-profile · friends
+│   │       └── settings/    password · notifications
+│   │                        payments · privacy · support
+│   └── home/                search · notifications
+├── components/              Shared UI
+├── contexts/                React context providers
+├── store/                   Redux Toolkit slices
+├── hooks/                   Custom hooks
+├── firebase/                Firebase client
+├── supabase/                Supabase client
+├── i18n/                    Translations
+├── theme/                   Design tokens
+├── types/                   Shared types
+└── utils/                   Helpers
+```
+
+<br/>
+
+## Running locally
+
+**Prerequisites:** Node.js 20+, the Expo CLI, and an Android or iOS simulator (or Expo Go on a device).
 
 ```bash
 git clone https://github.com/BILAL0SAAD/sportyzone-mobile-app.git
 cd sportyzone-mobile-app
-```
-
-2. **Install dependencies**
-
-```bash
 npm install
-# or
-yarn install
+cp .env.example .env
 ```
 
-3. **Configure Environment Variables**
-
-Create a `.env` file in the root directory:
+Fill in `.env`:
 
 ```env
-# Supabase Configuration
-EXPO_PUBLIC_SUPABASE_URL=your_supabase_url
-EXPO_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+EXPO_PUBLIC_FIREBASE_API_KEY=
+EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN=
+EXPO_PUBLIC_FIREBASE_PROJECT_ID=
+EXPO_PUBLIC_FIREBASE_STORAGE_BUCKET=
+EXPO_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=
+EXPO_PUBLIC_FIREBASE_APP_ID=
 
-# Stripe Payment Gateway
-STRIPE_PUBLISHABLE_KEY=your_stripe_publishable_key
-STRIPE_SECRET_KEY=your_stripe_secret_key
+EXPO_PUBLIC_SUPABASE_URL=
+EXPO_PUBLIC_SUPABASE_ANON_KEY=
 
-# Backend API
-API_BASE_URL=http://your-backend-url:4000/api
+EXPO_PUBLIC_API_BASE_URL=http://your-backend-host:4000/api
+EXPO_PUBLIC_STRIPE_PUBLISHABLE_KEY=
 ```
-
-4. **Update API Configuration**
-
-Edit `utils/axios.js` and update the `baseURL` to your backend server:
-
-```javascript
-baseURL: "http://YOUR_LOCAL_IP:4000/api";
-```
-
-5. **Start the development server**
 
 ```bash
-npx expo start
+npx expo start     # then press a for Android, i for iOS
 ```
 
-6. **Run on device/emulator**
+> **On keys** — only the publishable Stripe key belongs in a mobile client. The secret key stays on the backend, which creates the payment intent; the app never sees it. The Supabase anon key is safe to ship **provided Row Level Security is enabled** on every table.
 
-- **iOS Simulator:** Press `i`
-- **Android Emulator:** Press `a`
-- **Physical Device:** Scan QR code with Expo Go app
+<br/>
 
----
+## Backend
 
-## 🛠️ Tech Stack
+The app talks to [sports-app-backend](https://github.com/BILAL0SAAD/sports-app-backend) over REST.
 
-### Frontend
+| Area | Endpoints |
+|---|---|
+| **Auth** | `POST /auth/register` · `POST /auth/login` · `POST /auth/reset-password` |
+| **Players** | `GET /player` · `PUT /player` |
+| **Clubs** | `GET /clubs` · `GET /clubs/:id` |
+| **Bookings** | `POST /bookings` · `GET /bookings/user` |
+| **Posts** | `GET /posts/recommended` · `POST /posts` |
 
-- **Framework:** React Native with Expo
-- **Navigation:** React Navigation 6
-- **State Management:** React Context API
-- **HTTP Client:** Axios
-- **UI Components:** React Native Paper, React Native Elements
-- **Notifications:** Expo Notifications
-- **Storage:** AsyncStorage
-- **Maps:** React Native Maps
-- **Icons:** React Native Vector Icons, Ionicons
+Authentication is JWT: the server returns a token on login, it's kept in AsyncStorage, and an Axios interceptor attaches it to every subsequent request.
 
-### Backend & Services
+<br/>
 
-- **Authentication:** JWT Tokens
-- **Database:** Supabase (PostgreSQL)
-- **Payments:** Stripe API
-- **Push Notifications:** Expo Push Notifications
-- **Weather API:** OpenWeatherMap
+## Roadmap
 
----
+**Done** — authentication · stadium browsing and booking · teams and lineup editor · social feed · weather · payments
 
-## 📂 Project Structure
+**Next** — live match tracking · in-app chat · referee booking · equipment rental · analytics for club owners
 
-```
-sportyzone-mobile-app/
-├── assets/                  # Images, fonts, and static assets
-├── auth/                    # Authentication context and logic
-│   └── AuthContext.js
-├── components/              # Reusable UI components
-│   ├── Button.js
-│   ├── Post.js
-│   ├── SearchBar.js
-│   ├── Filters.js
-│   └── NotificationsIcon.js
-├── constants/               # Constants and configuration
-│   └── colors.js
-├── data/                    # Dummy data and mock data
-│   └── dummyData.js
-├── navigation/              # Navigation configuration
-│   └── StackNavigator.js
-├── screens/                 # Application screens
-│   ├── HomeScreen.js
-│   ├── Login.js
-│   ├── Signup.js
-│   ├── ProfileScreen.js
-│   └── ...
-├── utils/                   # Utility functions
-│   └── axios.js            # API configuration
-├── .env                     # Environment variables (not tracked)
-├── .gitignore
-├── App.js                   # Root component
-├── app.json                 # Expo configuration
-├── package.json
-└── README.md
-```
+<br/>
 
----
+## Licence
 
-## 🔧 Configuration
+MIT. See [LICENSE](LICENSE).
 
-### Backend API
-
-The app requires a backend server running. Update the API base URL in `utils/axios.js`:
-
-```javascript
-const axiosInstance = axios.create({
-  baseURL: "http://YOUR_IP_ADDRESS:4000/api",
-});
-```
-
-### Authentication Flow
-
-The app uses JWT token-based authentication:
-
-1. User logs in with email/password
-2. Server returns JWT token
-3. Token stored in AsyncStorage
-4. Token included in all subsequent API requests via Axios interceptor
-
----
-
-## 🌐 Backend API
-
-The mobile app connects to a Node.js/Express backend with the following endpoints:
-
-### Authentication
-
-- `POST /api/auth/register` - User registration
-- `POST /api/auth/login` - User login
-- `POST /api/auth/reset-password` - Password reset
-
-### Players
-
-- `GET /api/player` - Get current player profile
-- `PUT /api/player` - Update player profile
-
-### Posts
-
-- `GET /api/posts/recommended` - Get recommended posts
-- `POST /api/posts` - Create new post
-
-### Clubs & Stadiums
-
-- `GET /api/clubs` - Get all clubs
-- `GET /api/clubs/:id` - Get club details
-
-### Bookings
-
-- `POST /api/bookings` - Create booking request
-- `GET /api/bookings/user` - Get user bookings
-
-> **Note:** Backend repository link: [Add your backend repo URL here]
-
----
-
-## 📝 Usage Examples
-
-### Creating a Booking
-
-```javascript
-// Example: Book a stadium
-const bookStadium = async (clubId, date, time, sport) => {
-  try {
-    const response = await axiosInstance.post("/bookings", {
-      club_id: clubId,
-      booking_date: date,
-      booking_time: time,
-      sport: sport,
-      level: "Excellent",
-    });
-    console.log("Booking created:", response.data);
-  } catch (error) {
-    console.error("Booking failed:", error);
-  }
-};
-```
-
-### Managing Team Lineup
-
-```javascript
-// Example: Update team lineup
-const updateLineup = async (teamId, lineup) => {
-  try {
-    const response = await axiosInstance.put(`/teams/${teamId}/lineup`, {
-      lineup: lineup,
-    });
-    console.log("Lineup updated:", response.data);
-  } catch (error) {
-    console.error("Update failed:", error);
-  }
-};
-```
-
----
-
-## 🚧 Development Roadmap
-
-### Current Features ✅
-
-- [x] User authentication and authorization
-- [x] Stadium browsing and booking
-- [x] Team management with lineup editor
-- [x] Social feed and posts
-- [x] Weather integration
-- [x] Payment processing
-
-### Upcoming Features 🔜
-
-- [ ] Live match tracking
-- [ ] Video sharing and highlights
-- [ ] Advanced analytics dashboard
-- [ ] In-app chat system
-- [ ] Multi-currency support
-- [ ] Referee booking
-- [ ] Equipment rental integration
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Here's how you can help:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## 👨‍💻 Developer
-
-**Bilal Saad**
-
-- GitHub: [@BILAL0SAAD](https://github.com/BILAL0SAAD)
-- LinkedIn: [Belal Saad](https://www.linkedin.com/in/belal-saad-9455a7321/)
-- Email: belalsaad2001@gmail.com
-- Portfolio: [My Portfolio](https://my-portfolio-seven-kappa-31.vercel.app)
-
----
-
-## 🙏 Acknowledgments
-
-- Built as part of Software Engineering graduation project at Al-Sham Private University
-- Inspired by the need to simplify sports facility bookings
-- Special thanks to the open-source community
-
----
+<br/>
 
 <div align="center">
 
-### ⭐ Star this repository if you find it helpful!
+**MHD Bilal Saad**
 
-**Made with ❤️ and React Native**
+[belalsaad2001@gmail.com](mailto:belalsaad2001@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/belal-saad-9455a7321/) &nbsp;·&nbsp; [Portfolio](https://my-portfolio-seven-kappa-31.vercel.app)
 
 </div>
